@@ -1,4 +1,4 @@
-## How to synchronize remote github repository with eclispe project
+## \#1 How to synchronize remote github repository with eclispe project
 
 I thing different developers can tell different approaches about how to synchronize remote github repository with local eclipse project. Most of them will describe the publishing created project remotely, that is new project is created using eclipse first, and pushing it into github with creation new remote repository. Probably this is easiest and most proper approach, but I want to describe another way with counter-manner. As I can see the benefit of this approach is organizing the github without consideration of external features, such us programming language, IDE, tools etc. The drawback is the possibility of conflicts if some local and remote items will have similarity in further. In the scenario, that I going to describe, conflict situation is impossible. The main requirement is **DO NOT** create remote .gitignore file. So:
 
