@@ -49,4 +49,12 @@ Good design tell us that volatile code should be placed in module like Y, and in
 ![Stable module](http://twimgs.com/ddj/sdmagazine/images/sdm0503a/03sd.modulexsm.jpg) *Figure #4*
 ![Instable module](http://twimgs.com/ddj/sdmagazine/images/sdm0503a/03sd.moduleysm.jpg) *Figure #5*
 
-Good 
+Good design also demands that module like X should never depend upon module like Y. It makes module Y not changeable in situation when dependencies, which module Y depends upon, require flexibility.
+
+![Bad dependency](http://twimgs.com/ddj/sdmagazine/images/sdm0503a/03sd.modulex-ysm.jpg) *Figure #6*
+
+The measuring of instability will help to prevent the bed dependencies. So, if we'll declare all income dependencies as **Ca** - (Afferent Coupling), and output dependencies as **Ce** - (Efferent Coupling), and Instability as **I**, then we can calculate instability as:
+
+> *I = Ce / (Ce + Ca)*
+
+In conclusion need to say that classes or modules with low coefficient of instability must be abstract classes or interfaces.
